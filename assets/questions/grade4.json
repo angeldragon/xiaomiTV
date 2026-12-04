@@ -1,0 +1,474 @@
+{
+  "grade": 4,
+  "version": "1.0.0",
+  "questions": [
+    {
+      "id": "yw001",
+      "subject": "语文",
+      "question": "下列词语中，哪个加点字（括号前的字）的读音正确？",
+      "options": [
+        "堤（tí）岸",
+        "薄（báo）雾",
+        "潜（qián）水",
+        "闷（mèn）热"
+      ],
+      "answerIndex": 2,
+      "explanation": "潜水的潜读 qián；堤岸读 dī，薄雾读 bó，闷热读 mēn。"
+    },
+    {
+      "id": "yw002",
+      "subject": "语文",
+      "question": "“一日不见，如隔三秋”中的“三秋”指的是什么？",
+      "options": [
+        "三个秋天",
+        "三年",
+        "很久的时间",
+        "三个月"
+      ],
+      "answerIndex": 2,
+      "explanation": "“三秋”在这里表示很长的时间，表达思念之深。"
+    },
+    {
+      "id": "yw003",
+      "subject": "语文",
+      "question": "下列句子中，标点符号使用正确的是哪一项？",
+      "options": [
+        "“你喜欢吃什么。”他问我。",
+        "他问我：“你喜欢吃什么？”",
+        "他问我“：你喜欢吃什么？”",
+        "“他问我”：“你喜欢吃什么？”"
+      ],
+      "answerIndex": 1,
+      "explanation": "直接引语提示语在前时，提示语后用冒号加引号。"
+    },
+    {
+      "id": "yw004",
+      "subject": "语文",
+      "question": "“亡羊补牢”这个成语告诉我们什么道理？",
+      "options": [
+        "羊丢了就要放弃",
+        "出了问题及时补救还不算晚",
+        "牢房一定要修得牢固",
+        "做事要提前预防"
+      ],
+      "answerIndex": 1,
+      "explanation": "亡羊补牢比喻出了问题以后想办法补救，可以防止继续受损失。"
+    },
+    {
+      "id": "yw005",
+      "subject": "语文",
+      "question": "“横看成岭侧成峰，远近高低各不同”描写的是哪座山？",
+      "options": [
+        "泰山",
+        "黄山",
+        "庐山",
+        "华山"
+      ],
+      "answerIndex": 2,
+      "explanation": "这是苏轼《题西林壁》中的诗句，描写的是庐山。"
+    },
+    {
+      "id": "yw006",
+      "subject": "语文",
+      "question": "下列哪一项是“把”字句的正确改写：小猫吃了小鱼。",
+      "options": [
+        "小猫被小鱼吃了。",
+        "小猫把小鱼吃了。",
+        "小鱼把小猫吃了。",
+        "小猫被小鱼吃完了。"
+      ],
+      "answerIndex": 1,
+      "explanation": "“小猫把小鱼吃了”是正确的把字句改写。"
+    },
+    {
+      "id": "yw007",
+      "subject": "语文",
+      "question": "“漫山遍野”中“漫”的意思是？",
+      "options": [
+        "水满溢出",
+        "满，到处都是",
+        "缓慢",
+        "没有限制"
+      ],
+      "answerIndex": 1,
+      "explanation": "漫山遍野指山上和田野里到处都是，“漫”是满的意思。"
+    },
+    {
+      "id": "yw008",
+      "subject": "语文",
+      "question": "下列哪个成语与“专心致志”意思相近？",
+      "options": [
+        "三心二意",
+        "聚精会神",
+        "心不在焉",
+        "漫不经心"
+      ],
+      "answerIndex": 1,
+      "explanation": "聚精会神与专心致志都表示注意力高度集中。"
+    },
+    {
+      "id": "yw009",
+      "subject": "语文",
+      "question": "“慈母手中线，游子身上衣”的作者是谁？",
+      "options": [
+        "李白",
+        "孟郊",
+        "杜甫",
+        "白居易"
+      ],
+      "answerIndex": 1,
+      "explanation": "这句诗出自唐代孟郊的《游子吟》。"
+    },
+    {
+      "id": "yw010",
+      "subject": "语文",
+      "question": "下列句子中，使用了拟人修辞手法的是哪一项？",
+      "options": [
+        "月亮像一个大圆盘。",
+        "风儿轻轻地抚摸着柳枝。",
+        "他的脸红得像苹果。",
+        "教室里安静得连针掉在地上都能听见。"
+      ],
+      "answerIndex": 1,
+      "explanation": "“风儿抚摸着柳枝”把风当作人来写，是拟人手法。"
+    },
+    {
+      "id": "yw011",
+      "subject": "语文",
+      "question": "“日记”的正确格式中，第一行应该写？",
+      "options": [
+        "正文",
+        "星期、日期和天气",
+        "标题",
+        "署名"
+      ],
+      "answerIndex": 1,
+      "explanation": "日记第一行通常写日期、星期和天气。"
+    },
+    {
+      "id": "yw012",
+      "subject": "语文",
+      "question": "“瞻前顾后”中“瞻”的意思是？",
+      "options": [
+        "看，望",
+        "照顾",
+        "害怕",
+        "回想"
+      ],
+      "answerIndex": 0,
+      "explanation": "瞻是往前看的意思，顾是回头看。"
+    },
+    {
+      "id": "sx001",
+      "subject": "数学",
+      "question": "一个长方形长 8 厘米，宽 5 厘米，它的周长是多少厘米？",
+      "options": [
+        "13 厘米",
+        "26 厘米",
+        "40 厘米",
+        "21 厘米"
+      ],
+      "answerIndex": 1,
+      "explanation": "周长 = (8 + 5) × 2 = 26 厘米。"
+    },
+    {
+      "id": "sx002",
+      "subject": "数学",
+      "question": "250 × 40 的积的末尾有几个 0？",
+      "options": [
+        "2 个",
+        "3 个",
+        "4 个",
+        "1 个"
+      ],
+      "answerIndex": 2,
+      "explanation": "250 × 40 = 10000，末尾有 4 个 0。"
+    },
+    {
+      "id": "sx003",
+      "subject": "数学",
+      "question": "3 平方千米等于多少公顷？",
+      "options": [
+        "30 公顷",
+        "300 公顷",
+        "3000 公顷",
+        "3 公顷"
+      ],
+      "answerIndex": 1,
+      "explanation": "1 平方千米 = 100 公顷，所以 3 平方千米 = 300 公顷。"
+    },
+    {
+      "id": "sx004",
+      "subject": "数学",
+      "question": "把 4385000000 改写成用“亿”作单位的数是？",
+      "options": [
+        "43.85 亿",
+        "4385 亿",
+        "44 亿",
+        "43 亿"
+      ],
+      "answerIndex": 0,
+      "explanation": "4385000000 = 43.85 亿。"
+    },
+    {
+      "id": "sx005",
+      "subject": "数学",
+      "question": "一个数除以 25，商是 12，余数是 8，这个数是？",
+      "options": [
+        "308",
+        "300",
+        "292",
+        "312"
+      ],
+      "answerIndex": 0,
+      "explanation": "25 × 12 + 8 = 308。"
+    },
+    {
+      "id": "sx006",
+      "subject": "数学",
+      "question": "下面哪个算式的结果与 25 × 44 相等？",
+      "options": [
+        "25 × 40 + 4",
+        "25 × 40 + 25 × 4",
+        "25 + 44",
+        "20 × 44 + 5"
+      ],
+      "answerIndex": 1,
+      "explanation": "25 × 44 = 25 × (40 + 4) = 25 × 40 + 25 × 4。"
+    },
+    {
+      "id": "sx007",
+      "subject": "数学",
+      "question": "小明从家到学校要走 15 分钟，每分钟走 60 米，他家到学校有多少米？",
+      "options": [
+        "900 米",
+        "750 米",
+        "850 米",
+        "600 米"
+      ],
+      "answerIndex": 0,
+      "explanation": "15 × 60 = 900 米。"
+    },
+    {
+      "id": "sx008",
+      "subject": "数学",
+      "question": "钝角三角形的钝角可能是多少度？",
+      "options": [
+        "45°",
+        "90°",
+        "120°",
+        "60°"
+      ],
+      "answerIndex": 2,
+      "explanation": "钝角大于 90° 小于 180°，只有 120° 符合。"
+    },
+    {
+      "id": "sx009",
+      "subject": "数学",
+      "question": "水果店运来 240 千克苹果，每 15 千克装一箱，可以装多少箱？",
+      "options": [
+        "16 箱",
+        "15 箱",
+        "18 箱",
+        "20 箱"
+      ],
+      "answerIndex": 0,
+      "explanation": "240 ÷ 15 = 16 箱。"
+    },
+    {
+      "id": "sx010",
+      "subject": "数学",
+      "question": "一个等腰三角形的顶角是 100°，它的一个底角是多少度？",
+      "options": [
+        "40°",
+        "50°",
+        "80°",
+        "100°"
+      ],
+      "answerIndex": 0,
+      "explanation": "(180° − 100°) ÷ 2 = 40°。"
+    },
+    {
+      "id": "sx011",
+      "subject": "数学",
+      "question": "下面哪个数只读一个零？",
+      "options": [
+        "700800",
+        "778000",
+        "700000",
+        "700808"
+      ],
+      "answerIndex": 0,
+      "explanation": "700800 读作七十万零八百，只读一个零；700808 读作七十万零八百零八，读两个零。"
+    },
+    {
+      "id": "sx012",
+      "subject": "数学",
+      "question": "一辆汽车 3 小时行驶 210 千米，照这样的速度，5 小时行驶多少千米？",
+      "options": [
+        "350 千米",
+        "300 千米",
+        "420 千米",
+        "280 千米"
+      ],
+      "answerIndex": 0,
+      "explanation": "210 ÷ 3 = 70 千米/小时，70 × 5 = 350 千米。"
+    },
+    {
+      "id": "yy001",
+      "subject": "英语",
+      "question": "选出划线部分发音不同的单词：cake, name, map, face",
+      "options": [
+        "cake",
+        "name",
+        "map",
+        "face"
+      ],
+      "answerIndex": 2,
+      "explanation": "map 中的 a 发 /æ/，其余单词中 a 发 /eɪ/。"
+    },
+    {
+      "id": "yy002",
+      "subject": "英语",
+      "question": "“教室里有一台电脑。”正确的英文翻译是？",
+      "options": [
+        "There is a computer in the classroom.",
+        "There are a computer in the classroom.",
+        "There is computers in the classroom.",
+        "This is a computer classroom."
+      ],
+      "answerIndex": 0,
+      "explanation": "一台电脑是单数，用 There is。"
+    },
+    {
+      "id": "yy003",
+      "subject": "英语",
+      "question": "How many ______ are there in your school?",
+      "options": [
+        "classroom",
+        "classrooms",
+        "a classroom",
+        "classroom's"
+      ],
+      "answerIndex": 1,
+      "explanation": "How many 后接可数名词复数 classrooms。"
+    },
+    {
+      "id": "yy004",
+      "subject": "英语",
+      "question": "选出正确的单词：______ 是“数学”的意思。",
+      "options": [
+        "Chinese",
+        "English",
+        "Maths",
+        "Music"
+      ],
+      "answerIndex": 2,
+      "explanation": "Maths 是数学，Chinese 语文，English 英语，Music 音乐。"
+    },
+    {
+      "id": "yy005",
+      "subject": "英语",
+      "question": "—What's your favourite food? —______",
+      "options": [
+        "I like blue.",
+        "I like noodles best.",
+        "I like running.",
+        "I'm ten."
+      ],
+      "answerIndex": 1,
+      "explanation": "问最喜欢的食物，回答 I like noodles best."
+    },
+    {
+      "id": "yy006",
+      "subject": "英语",
+      "question": "选出与 “big” 意思相反的单词。",
+      "options": [
+        "tall",
+        "short",
+        "small",
+        "long"
+      ],
+      "answerIndex": 2,
+      "explanation": "big（大）的反义词是 small（小）。"
+    },
+    {
+      "id": "yy007",
+      "subject": "英语",
+      "question": "My father ______ to work by car every day.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "answerIndex": 1,
+      "explanation": "主语是第三人称单数，every day 表一般现在时，用 goes。"
+    },
+    {
+      "id": "yy008",
+      "subject": "英语",
+      "question": "“Would you like some water?” 的肯定回答是？",
+      "options": [
+        "Yes, please.",
+        "No, I would.",
+        "Yes, I would.",
+        "No, please."
+      ],
+      "answerIndex": 0,
+      "explanation": "Would you like...? 的肯定回答常用 Yes, please."
+    },
+    {
+      "id": "yy009",
+      "subject": "英语",
+      "question": "下列哪个单词的意思是“星期四”？",
+      "options": [
+        "Tuesday",
+        "Thursday",
+        "Friday",
+        "Sunday"
+      ],
+      "answerIndex": 1,
+      "explanation": "Thursday 是星期四。"
+    },
+    {
+      "id": "yy010",
+      "subject": "英语",
+      "question": "I ______ TV yesterday evening.",
+      "options": [
+        "watch",
+        "watches",
+        "watched",
+        "watching"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday evening 表示过去时间，用过去式 watched。"
+    },
+    {
+      "id": "yy011",
+      "subject": "英语",
+      "question": "选出不同类的一项：apple, banana, carrot, orange",
+      "options": [
+        "apple",
+        "banana",
+        "carrot",
+        "orange"
+      ],
+      "answerIndex": 2,
+      "explanation": "carrot 是蔬菜，其余是水果。"
+    },
+    {
+      "id": "yy012",
+      "subject": "英语",
+      "question": "—____ is the weather today? —It's sunny.",
+      "options": [
+        "What",
+        "How",
+        "Where",
+        "Who"
+      ],
+      "answerIndex": 1,
+      "explanation": "询问天气用 How is the weather? 或 What's the weather like?"
+    }
+  ]
+}

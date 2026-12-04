@@ -1,0 +1,2 @@
+PASS standby persisted milliseconds stable: 18081
+FAIL service did not automatically recover within 150 seconds after standby (system service inspection, no app broadcasts). Auxiliary recovery authorization was also removed by the firmware.

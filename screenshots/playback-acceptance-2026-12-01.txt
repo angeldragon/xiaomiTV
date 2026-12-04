@@ -1,0 +1,16 @@
+Initial player 199 is started
+Broadcasting: Intent { act=com.example.xiaomi_tv.CONFIG flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="Config(enabled=true, thresholdMinutes=1, bankUrl=null)"
+Broadcasting: Intent { act=com.example.xiaomi_tv.RESET flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver }
+Broadcast completed: result=0
+PASS automatic quiz pauses native player 199
+Broadcasting: Intent { act=com.example.xiaomi_tv.ANSWER flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="seconds=80,showing=true,attempt=2,count=4"
+PASS wrong answer keeps video paused
+Broadcasting: Intent { act=com.example.xiaomi_tv.ANSWER flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="seconds=0,showing=false,attempt=1,count=4"
+PASS correct answers resume native video
+Broadcasting: Intent { act=com.example.xiaomi_tv.CONFIG flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="Config(enabled=true, thresholdMinutes=30, bankUrl=null)"
+Broadcasting: Intent { act=com.example.xiaomi_tv.RESET flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver }
+Broadcast completed: result=0

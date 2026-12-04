@@ -1,0 +1,8 @@
+2026-12-01 actual reboot check (before reinstall/relaunch)
+After adb reboot, network ADB was disabled by the TV firmware.
+User re-enabled ADB without opening the guard application.
+Read-only check: dumpsys activity services com.example.xiaomi_tv -> (nothing)
+Read-only check: dumpsys package com.example.xiaomi_tv -> stopped=true
+Persisted elapsedMs=6012
+RESULT: FAIL automatic guard startup after actual reboot.
+No simulated boot broadcast was used as a substitute for this check.

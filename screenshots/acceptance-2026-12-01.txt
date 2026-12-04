@@ -1,0 +1,26 @@
+Broadcasting: Intent { act=com.example.xiaomi_tv.CONFIG flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="Config(enabled=true, thresholdMinutes=1, bankUrl=null)"
+Broadcasting: Intent { act=com.example.xiaomi_tv.RESET flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver }
+Broadcast completed: result=0
+PASS Automatic threshold : Broadcasting: Intent { act=com.example.xiaomi_tv.STATE flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver }
+Broadcast completed: result=0, data="seconds=60,showing=true,attempt=1,count=3"
+PASS Quiz excludes elapsed time : Broadcasting: Intent { act=com.example.xiaomi_tv.STATE flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver }
+Broadcast completed: result=0, data="seconds=60,showing=true,attempt=1,count=3"
+PASS Back cannot dismiss : Broadcasting: Intent { act=com.example.xiaomi_tv.STATE flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver }
+Broadcast completed: result=0, data="seconds=60,showing=true,attempt=1,count=3"
+PASS Wrong answer gives four : Broadcasting: Intent { act=com.example.xiaomi_tv.ANSWER flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="seconds=60,showing=true,attempt=2,count=4"
+PASS Wrong answer gives five : Broadcasting: Intent { act=com.example.xiaomi_tv.ANSWER flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="seconds=60,showing=true,attempt=3,count=5"
+PASS All correct resets : Broadcasting: Intent { act=com.example.xiaomi_tv.ANSWER flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="seconds=0,showing=false,attempt=1,count=5"
+Broadcasting: Intent { act=com.example.xiaomi_tv.CONFIG flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="Config(enabled=false, thresholdMinutes=1, bankUrl=null)"
+PASS Disabled stops timer : Broadcasting: Intent { act=com.example.xiaomi_tv.STATE flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver }
+Broadcast completed: result=0, data="seconds=0,showing=false,attempt=1,count=5"
+Broadcasting: Intent { act=com.example.xiaomi_tv.CONFIG flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="Config(enabled=true, thresholdMinutes=30, bankUrl=null)"
+Broadcasting: Intent { act=com.example.xiaomi_tv.CONFIG flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver (has extras) }
+Broadcast completed: result=0, data="Config(enabled=true, thresholdMinutes=30, bankUrl=null)"
+Broadcasting: Intent { act=com.example.xiaomi_tv.RESET flg=0x400000 cmp=com.example.xiaomi_tv/.SelfTestReceiver }
+Broadcast completed: result=0
